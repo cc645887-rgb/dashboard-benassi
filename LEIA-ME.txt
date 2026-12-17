@@ -1,0 +1,1 @@
+Dashboard Benassi atualizado. Abra index.html ou publique a pasta em hospedagem estática.
