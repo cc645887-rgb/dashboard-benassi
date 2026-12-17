@@ -1,1 +1,1 @@
-Dashboard Benassi atualizado. Abra index.html ou publique a pasta em hospedagem estática.
+Atualizacao do Dashboard Benassi. Substitua o arquivo index.html na raiz do repositorio GitHub pelo index.html deste pacote e confirme em Commit changes. Mantenha GitHub Pages em main / (root).
